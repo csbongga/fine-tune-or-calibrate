@@ -1,0 +1,29 @@
+class_id,class_name,crop,disease,exact_only,pv_train,pv_val,pv_lab_cal,pv_lab_test,pv_clean_total,pv_groups,pd_pool,pd_groups
+0,Apple___Apple_scab,Apple,Apple scab,1,441,63,63,63,630,626,93,91
+1,Apple___Cedar_apple_rust,Apple,Cedar apple rust,0,193,28,27,27,275,272,89,87
+2,Apple___healthy,Apple,Healthy,0,1152,164,164,165,1645,1619,91,89
+3,Blueberry___healthy,Blueberry,Healthy,0,1052,150,150,150,1502,1435,117,116
+4,Cherry_(including_sour)___healthy,Cherry,Healthy,0,598,85,86,85,854,730,57,56
+5,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize),Cercospora / Gray leaf spot,1,360,51,51,51,513,513,62,62
+6,Corn_(maize)___Common_rust_,Corn (maize),Common rust,0,835,119,119,119,1192,1192,116,115
+7,Corn_(maize)___Northern_Leaf_Blight,Corn (maize),Northern leaf blight,0,689,99,98,99,985,970,186,174
+8,Grape___Black_rot,Grape,Black rot,1,824,118,118,118,1178,1158,64,62
+9,Grape___healthy,Grape,Healthy,0,297,42,42,42,423,394,69,68
+10,Peach___healthy,Peach,Healthy,0,252,36,36,36,360,353,112,107
+11,"Pepper,_bell___Bacterial_spot",Pepper (bell),Bacterial spot,0,697,100,100,100,997,975,70,67
+12,"Pepper,_bell___healthy",Pepper (bell),Healthy,0,1034,148,148,148,1478,1329,61,61
+13,Potato___Early_blight,Potato,Early blight,1,700,100,100,100,1000,993,100,98
+14,Potato___Late_blight,Potato,Late blight,1,700,100,100,100,1000,995,94,91
+15,Raspberry___healthy,Raspberry,Healthy,0,260,37,37,37,371,218,119,118
+16,Soybean___healthy,Soybean,Healthy,0,3562,509,509,509,5089,3680,65,63
+17,Squash___Powdery_mildew,Squash,Powdery mildew,1,1284,184,184,183,1835,1833,130,128
+18,Strawberry___healthy,Strawberry,Healthy,0,319,45,46,46,456,440,96,96
+19,Tomato___Bacterial_spot,Tomato,Bacterial spot,1,1488,213,213,213,2127,2119,108,104
+20,Tomato___Early_blight,Tomato,Early blight,1,700,100,100,100,1000,1000,78,75
+21,Tomato___Late_blight,Tomato,Late blight,1,1334,191,191,191,1907,1875,104,99
+22,Tomato___Leaf_Mold,Tomato,Leaf mold (Passalora fulva),0,667,95,95,95,952,952,90,90
+23,Tomato___Septoria_leaf_spot,Tomato,Septoria leaf spot,1,1240,177,177,177,1771,1758,145,139
+24,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato yellow leaf curl virus,0,3749,536,536,536,5357,5170,74,72
+25,Tomato___Tomato_mosaic_virus,Tomato,Tomato mosaic virus,1,262,37,37,37,373,364,53,53
+26,Tomato___healthy,Tomato,Healthy,0,1111,159,159,159,1588,1509,63,63
+-1,TOTAL,ALL,ALL,11,25800,3686,3686,3686,36858,34472,2506,2444

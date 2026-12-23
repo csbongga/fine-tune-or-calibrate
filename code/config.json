@@ -1,0 +1,151 @@
+{
+  "job_id": "J261211-03",
+  "project": "field-shift-conformal-jcst",
+  "depends_on": "J261211-02",
+  "datasets": {
+    "source": {
+      "name": "PlantVillage",
+      "mendeley_id": "tywbtsjrjv/1",
+      "archive_name": "Plant_leaf_diseases_dataset_without_augmentation.zip",
+      "url": "https://data.mendeley.com/public-api/zip/tywbtsjrjv/download/1",
+      "expected_size": 868032562,
+      "expected_sha256": "ac3432453984d02a86197987e775a5429d0d59e7cc7c35bcf5a8f50349b90ff0",
+      "license": "CC0 1.0"
+    },
+    "target": {
+      "name": "PlantDoc",
+      "github_url": "https://github.com/pratikkayal/PlantDoc-Dataset.git",
+      "merge_splits": ["train", "test"],
+      "license": "CC BY 4.0"
+    }
+  },
+  "reused_splits": {
+    "source_job": "J261211-02a",
+    "num_classes": 27,
+    "classes_used_sha256": "CB9AAE669BC9410D3689C8B33B46568A9EC2FDBC267B75A22E87BEAC294EA755",
+    "pv_split_sha256": "C00EDAFD641CFDF304C3361E571714D2D90A222CF8B16981884B2AE5C5548DE3",
+    "pd_pool_sha256": "20BABCAF4C5392B31469FF1781860C835E0F35CDA6B62D8CB1D4E5D28DB51855"
+  },
+  "models": [
+    {
+      "id": "mobilenetv3_large_100.ra_in1k",
+      "short_name": "MobileNetV3-L",
+      "family": "CNN",
+      "source_lr": 0.0001,
+      "finetune_lr": 0.00003,
+      "img_size": 224,
+      "img_size_override": false
+    },
+    {
+      "id": "efficientnet_b0.ra_in1k",
+      "short_name": "EfficientNet-B0",
+      "family": "CNN",
+      "source_lr": 0.0001,
+      "finetune_lr": 0.00003,
+      "img_size": 224,
+      "img_size_override": false
+    },
+    {
+      "id": "resnet50.tv2_in1k",
+      "short_name": "ResNet-50",
+      "family": "CNN",
+      "source_lr": 0.0001,
+      "finetune_lr": 0.00003,
+      "img_size": 224,
+      "img_size_override": false
+    },
+    {
+      "id": "convnext_tiny.fb_in1k",
+      "short_name": "ConvNeXt-Tiny",
+      "family": "CNN",
+      "source_lr": 0.0001,
+      "finetune_lr": 0.00003,
+      "img_size": 224,
+      "img_size_override": false
+    },
+    {
+      "id": "swin_tiny_patch4_window7_224.ms_in1k",
+      "short_name": "Swin-Tiny",
+      "family": "Transformer",
+      "source_lr": 0.00005,
+      "finetune_lr": 0.000015,
+      "img_size": 224,
+      "img_size_override": false
+    },
+    {
+      "id": "vit_small_patch14_dinov2.lvd142m",
+      "short_name": "ViT-S-DINOv2",
+      "family": "Transformer",
+      "source_lr": 0.00005,
+      "finetune_lr": 0.000015,
+      "img_size": 224,
+      "img_size_override": true,
+      "note": "timm default input_size is 518; explicitly passed img_size=224"
+    }
+  ],
+  "seeds": [1, 2, 3],
+  "training": {
+    "pretrained": true,
+    "img_size": 224,
+    "eval_resize": 256,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "weight_decay": 0.05,
+    "scheduler": "cosine_with_1_warmup_epoch",
+    "warmup_epochs": 1,
+    "epochs": 15,
+    "label_smoothing": 0.0,
+    "mixed_precision": true,
+    "train_aug": {
+      "random_resized_crop_scale": [0.6, 1.0],
+      "horizontal_flip_p": 0.5,
+      "color_jitter": [0.2, 0.2, 0.2]
+    },
+    "checkpoint_selection": "pv_val_macro_f1"
+  },
+  "conformal": {
+    "main_scores": ["LAC", "RAPS"],
+    "appendix_scores": ["APS", "APS_rand"],
+    "raps_k_reg": 1,
+    "raps_lambda": 0.01,
+    "randomised_main": false,
+    "temperature_scaling": false,
+    "alphas": [0.05, 0.10, 0.20],
+    "repeats": 20,
+    "repeat_seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "field_split_ratios": {"field_cal_pool": 0.50, "field_test": 0.50},
+    "c1_n_per_class": [1, 2, 3, 5, 10, 15, 20, "all"],
+    "c2_domain_classifier": {
+      "model": "LogisticRegression_L2_StandardScaler",
+      "cv_folds": 5,
+      "cv_scoring": "neg_log_loss",
+      "weight_clip": [0.01, 100.0]
+    },
+    "ece_bins": 15,
+    "class_cond_min_test_n": 5
+  },
+  "phase_c_budget": {
+    "field_repeats": [1, 2, 3, 4, 5],
+    "budgets_per_class": [6, 10, 20],
+    "strategies": {
+      "S0": {"name": "calibrate_only", "ft_fraction": 0.0, "cal_domain": "field"},
+      "S1": {"name": "half_ft_half_cal", "ft_fraction": 0.5, "cal_domain": "field"},
+      "S2": {"name": "most_ft_rest_cal", "ft_fraction": 0.75, "cal_domain": "field", "min_cal_per_class": 1},
+      "S3": {"name": "all_ft_pv_cal_ref", "ft_fraction": 1.0, "cal_domain": "pv_lab_cal", "valid_conformal": false}
+    },
+    "finetune": {
+      "scope": "whole_network",
+      "lr_multiplier_of_source": 0.3,
+      "optimizer": "AdamW",
+      "weight_decay": 0.05,
+      "epochs": 20,
+      "scheduler": "cosine_with_1_warmup_epoch",
+      "warmup_epochs": 1,
+      "early_stopping": false,
+      "field_val_set": false,
+      "batch_size_max": 32,
+      "class_balanced_sampling": true,
+      "mixed_precision": true
+    }
+  }
+}

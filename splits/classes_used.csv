@@ -1,0 +1,28 @@
+class_id,class_name,crop,disease,match,exact_only,mapping_pv_folder,pv_folder,mapping_pd_folder,pd_folder,pv_count_raw,pv_count_clean,pd_count_raw,pd_count_clean
+0,Apple___Apple_scab,Apple,Apple scab,exact,1,Apple___Apple_scab,Apple___Apple_scab,Apple Scab Leaf,Apple Scab Leaf,630,630,93,93
+1,Apple___Cedar_apple_rust,Apple,Cedar apple rust,likely,0,Apple___Cedar_apple_rust,Apple___Cedar_apple_rust,Apple rust leaf,Apple rust leaf,275,275,89,89
+2,Apple___healthy,Apple,Healthy,likely,0,Apple___healthy,Apple___healthy,Apple leaf,Apple leaf,1645,1645,91,91
+3,Blueberry___healthy,Blueberry,Healthy,likely,0,Blueberry___healthy,Blueberry___healthy,Blueberry leaf,Blueberry leaf,1502,1502,117,117
+4,Cherry_(including_sour)___healthy,Cherry,Healthy,likely,0,Cherry_(including_sour)___healthy,Cherry___healthy,Cherry leaf,Cherry leaf,854,854,57,57
+5,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn (maize),Cercospora / Gray leaf spot,exact,1,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn___Cercospora_leaf_spot Gray_leaf_spot,Corn Gray leaf spot,Corn Gray leaf spot,513,513,68,62
+6,Corn_(maize)___Common_rust_,Corn (maize),Common rust,likely,0,Corn_(maize)___Common_rust_,Corn___Common_rust,Corn rust leaf,Corn rust leaf,1192,1192,116,116
+7,Corn_(maize)___Northern_Leaf_Blight,Corn (maize),Northern leaf blight,likely,0,Corn_(maize)___Northern_Leaf_Blight,Corn___Northern_Leaf_Blight,Corn leaf blight,Corn leaf blight,985,985,192,186
+8,Grape___Black_rot,Grape,Black rot,exact,1,Grape___Black_rot,Grape___Black_rot,grape leaf black rot,grape leaf black rot,1180,1178,64,64
+9,Grape___healthy,Grape,Healthy,likely,0,Grape___healthy,Grape___healthy,grape leaf,grape leaf,423,423,69,69
+10,Peach___healthy,Peach,Healthy,likely,0,Peach___healthy,Peach___healthy,Peach leaf,Peach leaf,360,360,112,112
+11,"Pepper,_bell___Bacterial_spot",Pepper (bell),Bacterial spot,likely,0,"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",Bell_pepper leaf spot,Bell_pepper leaf spot,997,997,71,70
+12,"Pepper,_bell___healthy",Pepper (bell),Healthy,likely,0,"Pepper,_bell___healthy","Pepper,_bell___healthy",Bell_pepper leaf,Bell_pepper leaf,1478,1478,61,61
+13,Potato___Early_blight,Potato,Early blight,exact,1,Potato___Early_blight,Potato___Early_blight,Potato leaf early blight,Potato leaf early blight,1000,1000,117,100
+14,Potato___Late_blight,Potato,Late blight,exact,1,Potato___Late_blight,Potato___Late_blight,Potato leaf late blight,Potato leaf late blight,1000,1000,105,94
+15,Raspberry___healthy,Raspberry,Healthy,likely,0,Raspberry___healthy,Raspberry___healthy,Raspberry leaf,Raspberry leaf,371,371,119,119
+16,Soybean___healthy,Soybean,Healthy,likely,0,Soybean___healthy,Soybean___healthy,Soyabean leaf,Soyabean leaf,5090,5089,65,65
+17,Squash___Powdery_mildew,Squash,Powdery mildew,exact,1,Squash___Powdery_mildew,Squash___Powdery_mildew,Squash Powdery mildew leaf,Squash Powdery mildew leaf,1835,1835,130,130
+18,Strawberry___healthy,Strawberry,Healthy,likely,0,Strawberry___healthy,Strawberry___healthy,Strawberry leaf,Strawberry leaf,456,456,96,96
+19,Tomato___Bacterial_spot,Tomato,Bacterial spot,exact,1,Tomato___Bacterial_spot,Tomato___Bacterial_spot,Tomato leaf bacterial spot,Tomato leaf bacterial spot,2127,2127,110,108
+20,Tomato___Early_blight,Tomato,Early blight,exact,1,Tomato___Early_blight,Tomato___Early_blight,Tomato Early blight leaf,Tomato Early blight leaf,1000,1000,88,78
+21,Tomato___Late_blight,Tomato,Late blight,exact,1,Tomato___Late_blight,Tomato___Late_blight,Tomato leaf late blight,Tomato leaf late blight,1909,1907,111,104
+22,Tomato___Leaf_Mold,Tomato,Leaf mold (Passalora fulva),likely,0,Tomato___Leaf_Mold,Tomato___Leaf_Mold,Tomato mold leaf,Tomato mold leaf,952,952,91,90
+23,Tomato___Septoria_leaf_spot,Tomato,Septoria leaf spot,exact,1,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,Tomato Septoria leaf spot,Tomato Septoria leaf spot,1771,1771,151,145
+24,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato,Tomato yellow leaf curl virus,likely,0,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato leaf yellow virus,Tomato leaf yellow virus,5357,5357,76,74
+25,Tomato___Tomato_mosaic_virus,Tomato,Tomato mosaic virus,exact,1,Tomato___Tomato_mosaic_virus,Tomato___Tomato_mosaic_virus,Tomato leaf mosaic virus,Tomato leaf mosaic virus,373,373,54,53
+26,Tomato___healthy,Tomato,Healthy,likely,0,Tomato___healthy,Tomato___healthy,Tomato leaf,Tomato leaf,1591,1588,63,63

@@ -1,0 +1,48 @@
+{
+  "stage": "colab",
+  "status": "ok",
+  "python_version": "3.13.18",
+  "torch_version": "2.14.1+cu130",
+  "timm_version": "1.0.31",
+  "imagehash_version": "4.3.2",
+  "pillow_version": "13.0.0",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA L4",
+  "cpu_name": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "dinov2_source": "torch.hub: facebookresearch/dinov2 (dinov2_vits14)",
+  "archive_info": {
+    "pv_zip_sha256": "ac3432453984d02a86197987e775a5429d0d59e7cc7c35bcf5a8f50349b90ff0",
+    "pv_zip_bytes": 868032562,
+    "pd_git_commit": "5467f6012d78d1c446145d5f582da6096f852ae8"
+  },
+  "pv_non_img_files": [],
+  "pd_non_img_files": [],
+  "n_classes_used": 27,
+  "pv_all_stats": {
+    "total_images": 55448,
+    "primary_pairs": 3627,
+    "dup_groups": 1371,
+    "images_in_groups": 4411,
+    "cross_class_groups": 5,
+    "cross_class_images_removed": 11,
+    "largest_group_size": 960
+  },
+  "pd_all_stats": {
+    "total_images": 2578,
+    "primary_pairs": 102,
+    "dup_groups": 94,
+    "images_in_groups": 192,
+    "cross_class_groups": 34,
+    "cross_class_images_removed": 70,
+    "largest_group_size": 3
+  },
+  "cross_dataset_pairs": 0,
+  "cross_dataset_unique_pd": 0,
+  "cross_dataset_reverse_only_pairs": 0,
+  "pd_partial_cross_group_members": 0,
+  "pv_leaked_groups_assertion": 0,
+  "pv_clean_total": 36858,
+  "pd_pool_total": 2506,
+  "elapsed_sec": 667.41,
+  "elapsed_min": 11.12
+}

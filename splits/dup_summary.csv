@@ -1,0 +1,6 @@
+scope,images_raw,dup_groups_within,images_in_dup_groups,cross_class_groups,cross_class_removed,cross_dataset_removed,images_clean_kept,largest_group_size
+PlantVillage_all_folders,55448,1371,4411,5,11,0,55437,960
+PlantVillage_27_classes_used,36866,955,3344,2,8,0,36858,960
+PlantDoc_all_folders,2578,94,192,34,70,0,2508,3
+PlantDoc_27_classes_used,2576,94,192,34,70,0,2506,3
+Cross_dataset_PD_vs_PV,2578,0,0,0,0,0,2506,0
